@@ -40,7 +40,7 @@ the personal history of filled trades for the account
 - [binance](https://github.com/binance-exchange/binance-official-api-docs/blob/master/rest-api.md#recent-trades-list)
 - [coinbase]( https://docs.pro.coinbase.com/#get-product-order-book)
 
-~Returned Type:~
+*Returned Type:*
 ```
 TODO
 ```
