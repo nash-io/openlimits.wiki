@@ -40,6 +40,11 @@ the personal history of filled trades for the account
 - [binance](https://github.com/binance-exchange/binance-official-api-docs/blob/master/rest-api.md#recent-trades-list)
 - [coinbase]( https://docs.pro.coinbase.com/#get-product-order-book)
 
+~Returned Type:~
+```
+TODO
+```
+
 ### fetchOHLCV
 a list of candles or kline data for traded volumes in different timeframes 1m, 15m, 1h, 1d, ... + OHLCV structure
 
@@ -101,11 +106,3 @@ transactions, transfers, referrals, cashbacks + ledger entry structure
 ### transfer
 
 required if exchange has multiple accounts or sub-accounts
-
-
-
-
-Returned values:
-```
-TODO
-```
