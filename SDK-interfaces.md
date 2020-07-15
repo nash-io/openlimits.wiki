@@ -1,35 +1,6 @@
-
-
 # Public API
-## Exchange Information, Fee Schedule and Trading Rules
-
-### fetchMarkets
-
-a list of trading pairs and their statuses + market structure
-
-### fetchCurrencies
-
-a list of tokens or assets and their statuses + currency structure
-
-### fetchTradingLimits
-
-min/max order volume, price, cost, precision, etc...
-
-### fetchTradingFees
-
- trading fees, either public or personal
-
-### fetchFundingLimits 
-
-a list of withdrawal limits
 
 ## Market Data
-
-### fetchTicker
- 24h volumes and stats + ticker structure
-### fetchOrderBook
- 
-L2/L3 + orderbook structure
 
 ### getTrades
 A list of recent public trades
@@ -86,6 +57,38 @@ A list of recent public trades
   }
 ]
 ```
+
+# TODO
+## Exchange Information, Fee Schedule and Trading Rules
+### fetchMarkets
+
+a list of trading pairs and their statuses + market structure
+
+### fetchCurrencies
+
+a list of tokens or assets and their statuses + currency structure
+
+### fetchTradingLimits
+
+min/max order volume, price, cost, precision, etc...
+
+### fetchTradingFees
+
+ trading fees, either public or personal
+
+### fetchFundingLimits 
+
+a list of withdrawal limits
+
+## Market Data
+
+### fetchTicker
+ 24h volumes and stats + ticker structure
+### fetchOrderBook
+ 
+L2/L3 + orderbook structure
+
+
 
 ### get_user_trades
 
