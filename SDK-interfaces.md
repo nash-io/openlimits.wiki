@@ -86,7 +86,8 @@ A list of recent public trades
   }
 ]
 ```
-### get_trades(SYMBOL)
+
+### get_user_trades
 
 the personal history of filled trades for the account
 
