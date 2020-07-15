@@ -83,9 +83,9 @@ the personal history of filled trades for the account
 [
   {
     "id": 28457,
-    "time": timestamp or datetime ?,
-    "price": String or Float,
-    "qty": String or Float,
+    "time": datetime,
+    "price": Decimal,
+    "qty": Decimal,
   }
 ]
 ```
