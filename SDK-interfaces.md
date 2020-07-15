@@ -32,10 +32,7 @@ a list of withdrawal limits
 L2/L3 + orderbook structure
 
 ### fetchTrades
-a list of recent public trades + trade structure
-### get_trades(SYMBOL)
-
-the personal history of filled trades for the account
+A list of recent public trades
 
 - [binance](https://github.com/binance-exchange/binance-official-api-docs/blob/master/rest-api.md#recent-trades-list)
 
@@ -89,6 +86,10 @@ the personal history of filled trades for the account
   }
 ]
 ```
+### get_trades(SYMBOL)
+
+the personal history of filled trades for the account
+
 
 ### fetchOHLCV
 a list of candles or kline data for traded volumes in different timeframes 1m, 15m, 1h, 1d, ... + OHLCV structure
