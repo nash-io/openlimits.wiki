@@ -31,7 +31,7 @@ a list of withdrawal limits
  
 L2/L3 + orderbook structure
 
-### fetchTrades
+### getTrades
 A list of recent public trades
 
 - [binance](https://github.com/binance-exchange/binance-official-api-docs/blob/master/rest-api.md#recent-trades-list)
