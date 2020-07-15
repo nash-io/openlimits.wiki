@@ -72,10 +72,9 @@ the personal history of filled trades for the account
 
 *parameters*
 
-```
-symbol: String
+|Name 	| Type   | Mandatory | Description
+|symbol | STRING | YES 	| ex: BTCUUSDT
 
-```
 
 *Returned Type:*
 ```
